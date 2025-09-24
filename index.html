@@ -195,6 +195,13 @@
         <button class="course-btn edit-btn" onclick="editCourse(1)">Edit</button>
       </div>
     </li>
+    <li class="course-item">
+      <span class="course-name" id="course-name-1">Engineering Drawing</span>
+      <div class="course-buttons">
+        <a class="course-btn watch-btn" id="course-link-1" href="https://www.youtube.com/playlist?list=PLdM-WZokR4tagRFQHnbug8pNYugGXUx6b" target="_blank">Watch</a>
+        <button class="course-btn edit-btn" onclick="editCourse(1)">Edit</button>
+      </div>
+    </li>
 
     <li class="course-item">
       <span class="course-name" id="course-name-2">Engineering Physics</span>
@@ -273,6 +280,41 @@
     if (newLink) linkTag.href = newLink;
   }
 </script>
+<script>
+
+  document.addEventListener("DOMContentLoaded", () => {
+    for (let i = 1; i <= 5; i++) {
+      const savedName = localStorage.getItem(`course-name-${i}`);
+      const savedLink = localStorage.getItem(`course-link-${i}`);
+      
+      if (savedName) {
+        document.getElementById(`course-name-${i}`).textContent = savedName;
+      }
+      if (savedLink) {
+        document.getElementById(`course-link-${i}`).href = savedLink;
+      }
+    }
+  });
+
+
+  function editCourse(courseIndex) {
+    const nameSpan = document.getElementById(`course-name-${courseIndex}`);
+    const linkTag = document.getElementById(`course-link-${courseIndex}`);
+
+    const newName = prompt("Edit course name:", nameSpan.textContent);
+    if (newName) {
+      nameSpan.textContent = newName;
+      localStorage.setItem(`course-name-${courseIndex}`, newName);
+    }
+
+    const newLink = prompt("Edit course link:", linkTag.href);
+    if (newLink) {
+      linkTag.href = newLink;
+      localStorage.setItem(`course-link-${courseIndex}`, newLink);
+    }
+  }
+</script>
+
 
 </body>
 </html>
