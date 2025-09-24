@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daily To-Do List</title>
+    <link rel="stylesheet" href="todo-style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Daily Tasks Manager</h1>
+
+        <aside>
+            <div id="status">Select a date to load or save records.</div>
+            <p>Select date for new record</p>
+            <input type="date" name="date" id="date">
+        </aside>
+
+        <form id="todo-form">
+            <label>
+                <input type="checkbox" name="sigma_batch" id="sigma_batch">
+                Sigma WebDev
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Lecture Notes:</p>
+            <textarea name="sigma_batch-lec" id="sigma_batch-lec" rows="1"></textarea><br><br>
+
+            <label>
+                <input type="checkbox" name="python_refresher" id="python_refresher">
+                Python Refresher - 2lec
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Lecture Note:</p>
+            <textarea name="python_refresher-lec" id="python_refresher-lec" rows="1"></textarea><br><br>
+
+            <label>
+                <input type="checkbox" name="data_science" id="data_science">
+                Data Science - 2lec
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Lecture Note:</p>
+            <textarea name="data_science-lec" id="data_science-lec" rows="1"></textarea><br><br>
+
+            <label>
+                <input type="checkbox" name="physics" id="physics">
+                Physics (M,W,F)
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Minutes completed:</p>
+            <textarea name="physics-lec" id="physics-lec" rows="1"></textarea><br><br>
+
+            <label>
+                <input type="checkbox" name="maths" id="maths">
+                Maths (M,W,F)
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Lecture Note:</p>
+            <textarea name="maths-lec" id="maths-lec" rows="1"></textarea><br><br>
+
+            <label>
+                <input type="checkbox" name="ee_notes" id="ee_notes">
+                Electrical Engineering - (T,T,S)
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Notes Reading:</p>
+            <textarea name="ee_notes-lec" id="ee_notes-lec" rows="1"></textarea><br><br>
+
+            <label>
+                <input type="checkbox" name="ed_youtube" id="ed_youtube">
+                Engineering Drawing (T,T,S)
+            </label>
+            <div class="subject-controls">
+                <button type="button" class="edit-subject">Edit</button>
+                <button type="button" class="remove-subject">Remove</button>
+            </div>
+            <p>- Lecture Note:</p>
+            <textarea name="ed_youtube-lec" id="ed_youtube-lec" rows="1"></textarea><br><br>
+        </form>
+
+
+    </main>
+
+    <footer>
+    &copy; 2025 Abhishek Sharma | Academic Plan For NSU | Designed for personal use
+  </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
